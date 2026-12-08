@@ -1265,2565 +1265,6 @@
     "fileHash": "sha256-ff37203f3d0646e1f524b9359f3f07af047dbacc9b2a7cdba5381413e6f97494"
   },
   {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/AileTV.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "Ümitmod-turksinema1",
-    "internalName": "AileTV",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Aile TV · hakankara (Forum Sinetech) canlı IPTV eklentisi. Canlı spor, ulusal ve seçilebilir kategoriler.",
-    "fileSize": 124979,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/ailetv.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-a1343043abbe0e5ea358965c0605ef33cd433bb9ee3c534f8dbf6947e9b6f283"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/AltiYuzAltmisAltiFilmIzle.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema2",
-    "internalName": "AltiYuzAltmisAltiFilmIzle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Alti Yuz Altmis Alti Film Izle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 111863,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/AltiYuzAltmisAltiFilmIzle.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-a414e36c4634e90b9d8aabd717267e8cdd83b4bfb0399ae9fd823170b514dd9f"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/AniArsiv.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema3",
-    "internalName": "AniArsiv",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "AniArşiv · Güncel ve klasik anime arşivi, Türkçe altyazı",
-    "fileSize": 115289,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "iconUrl": "https://aniarsiv.com/favicon.ico",
-    "apiVersion": 1,
-    "fileHash": "sha256-61ee5a97c0f4284dde125323050cbce9a25b9a4948c20ab92b1feb947fa9d369"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/AnizmProvider.cs3",
-    "status": 1,
-    "version": 24,
-    "name": "Ümitmod-turksinema4",
-    "internalName": "AnizmProvider",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Anizm (anizm.com.tr) · Türkçe altyazılı anime sağlayıcısı",
-    "fileSize": 118266,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "iconUrl": "https://anizm.com.tr/images/logo_128x128.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-9b6c81bd580ab58955ebabceb85a0cd4a714c3685e296d91770e72c90122af08"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/ArcanaDrama.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema5",
-    "internalName": "ArcanaDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Arcana Drama · Asya mini dizileri, popüler dikey dramalar ve Türkçe altyazılı içerikler.",
-    "fileSize": 119915,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/arcanadrama.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-3dc7cbe56a0c4907ccd352a788bcf0a45c0198e32086ea89861634713ce99330"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/AsidbDrama.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema6",
-    "internalName": "AsidbDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "asidbRAMA · Soda Reels popüler dikey kısa drama dizileri ve trend bölümler.",
-    "fileSize": 112371,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/asidbDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-3c0434ecd98218a7e97c267e71d1b4e28c9f0e6acc2b30a48b3e9b16c1d266b3"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/BelgeselX.cs3",
-    "status": 3,
-    "version": 10,
-    "name": "Ümitmod-turksinema7",
-    "internalName": "BelgeselX",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Belgesel X · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 150744,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-6f94e81eafdc4ee0ed9b5212e8c1134143dd11aa8be0df506b717073d7c3e8bf"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/BingeBang.cs3",
-    "status": 3,
-    "version": 3,
-    "name": "Ümitmod-turksinema8",
-    "internalName": "BingeBang",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "BingeBang - Film ve Dizi Portali (bingebang.st). 4K Ultra HD ve Full HD HLS akislari.",
-    "fileSize": 131397,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "all",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://bingebang.st/icon-512.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-aecd055fdfe21f77d1fe7ed67273fc78d38ace4e051c026ab508681ffd4f0a2b"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Catcast.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema9",
-    "internalName": "Catcast",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Catcast TV · Sadece Türkçe Canlı Kanallar (Ulusal, Haber, Sinema, Dizi, Spor, Müzik, Çocuk, Belgesel)",
-    "fileSize": 129464,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/catcast.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-402ec976101d70a8c89f9e0bd2407e99342ad3da18590675ce2202480d965253"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CineCat.cs3",
-    "status": 3,
-    "version": 2,
-    "name": "Ümitmod-turksinema10",
-    "internalName": "CineCat",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Cinecat · Dizi & Film Portalı (cinecat.eu)",
-    "fileSize": 829817,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "all",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://cinecat.eu/android-chrome-192x192.png?v=3",
-    "apiVersion": 1,
-    "fileHash": "sha256-3b4fbc04573ed411799d1602d8bed7837a6c04b96341b9e1c6c34133f2657ca2"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CineSimkl.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Ümitmod-turksinema11",
-    "internalName": "CineSimkl",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "CineSimkl · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 829282,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=simkl.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-24ee8de629379b568e99e719114638a63086932bb2292ee2deab5a1b940a582c"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiDiziNet.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "Ümitmod-turksinema12",
-    "internalName": "CizgiDiziNet",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioKids · ÇizgiDizi.net çizgi dizi arşivi",
-    "fileSize": 140000,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiFilmIzleInfo.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema13",
-    "internalName": "CizgiFilmIzleInfo",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioKids · Cizgifilmizle.info çizgi film arşivi",
-    "fileSize": 113481,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilmizle.info&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-dffed30514a83bf6bf8913ad13f5fa6c0c12b9773f887c8df91aa61838cb39cb"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiFilmTv.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema14",
-    "internalName": "CizgiFilmTv",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioKids · Cizgifilm.tv çizgi film kataloğu",
-    "fileSize": 113197,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilm.tv&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-975d43e40715019f3c83cff247d5b9873d52cfffe634818cdae530364d91cf49"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiMax.cs3",
-    "status": 1,
-    "version": 11,
-    "name": "Ümitmod-turksinema15",
-    "internalName": "CizgiMax",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Cizgi Max · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 147265,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-50a1a08fe9e20915bb08d9c8d36b4348f37a8b9e8e682d819e9c7fb5befa1a9f"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiPortal.cs3",
-    "status": 1,
-    "version": 4,
-    "name": "Ümitmod-turksinema16",
-    "internalName": "CizgiPortal",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioKids · Çizgi Portal çizgi dizi ve film kaynağı",
-    "fileSize": 113709,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgiportal.net&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-fcefb77f15800dbe3914241ab657ff7d852b5a0ccaab1b6eceece3538ac2d06e"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiSite.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema17",
-    "internalName": "CizgiSite",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioKids · cizgi.site Türkçe çizgi film kaynağı",
-    "fileSize": 112073,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgi.site&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-ccbbb47837d55a7eeb9f74a4ab50ea8d594105817b5a26ce70dd7141965cd0a8"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiVeDizi.cs3",
-    "status": 1,
-    "version": 27,
-    "name": "Ümitmod-turksinema18",
-    "internalName": "CizgiVeDizi",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Çizgi, anime, dizi ve film kataloğu; güncel merkez player ve bölüm kaynaklarını çözer.",
-    "fileSize": 142328,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://cizgivedizi.net/Logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-2c31d7b5669cb19d7604ad0c9c689ad00f7726767425abd42b75d197978079ef"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/ClipBox.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Ümitmod-turksinema19",
-    "internalName": "ClipBox",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Clip Box · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 835670,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/ClipBox.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-4c9aeeb4e4639ed7f6ca69892fd413f9e29b1604b827cd6081fee32b8babea38"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CNCVerseDisneyPlus.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema20",
-    "internalName": "CNCVerseDisneyPlus",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Disney Plus · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 154867,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-040e14fd44bc63953b758c4a0ac548df80122073b632506638f7226e07d5e769"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CNCVerseNetflix.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema21",
-    "internalName": "CNCVerseNetflix",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Netflix Mirror · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 154888,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-e2fc1fadfb5a5b3fc7b792cbf839950ece19980e3f5ea2985fc52ff7d5ee99eb"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CNCVersePrimeVideo.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema22",
-    "internalName": "CNCVersePrimeVideo",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Prime Video Mirror · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 154885,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-df69cc7d53c6f25375ee3ab3e09e49ff23f17caf232f7aecddb36928c6043099"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DDizi.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema23",
-    "internalName": "DDizi",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "D Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 117801,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.ddizi.tel&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-7e5ae25f4cb18f0a9f80804b8950a7cb490c45d4039111748a32e68d568b3ea3"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DDiziAlternatif.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema24",
-    "internalName": "DDiziAlternatif",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "D Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 125140,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.ddizi.tel&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-add4afab495d90552457e036778158838273b0bf28ee3b789392bc2653c62ae8"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziBal.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema25",
-    "internalName": "DiziBal",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "DiziBal · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144432,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-1d9e3fd4f293fc3eb092e087227e46dcbff67d6791cbd8e48314b3ff0375dff2"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziBol.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema26",
-    "internalName": "DiziBol",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "DiziBol · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144467,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizibol.org&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-c830d713f2cbbfa245dfbb64093dabd69a527d02ce5e3cd204b09a49a2f7060f"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziBox.cs3",
-    "status": 3,
-    "version": 11,
-    "name": "Ümitmod-turksinema27",
-    "internalName": "DiziBox",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Dizi Box · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 128412,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizibox.live&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-ee586020947ae3d2869b9915b9212023d2e755fd0ce11cc01725cf8decd03c70"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziFilmIzle.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema28",
-    "internalName": "DiziFilmIzle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "DiziFilmİzle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144486,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziFilmIzle.jpg",
-    "apiVersion": 1,
-    "fileHash": "sha256-a60a025d693fbe0c718dbd72c0a0bcdeecc7235ed686d0bfa3f77af172cfb493"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Dizilla.cs3",
-    "status": 1,
-    "version": 18,
-    "name": "Ümitmod-turksinema29",
-    "internalName": "Dizilla",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Dizilla · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 276857,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.club&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-41fb36a2557a45666a5392b0fcb895838010db04941875e008f940ff130badf2"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziMom.cs3",
-    "status": 1,
-    "version": 13,
-    "name": "Ümitmod-turksinema30",
-    "internalName": "DiziMom",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Dizi Mom · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 138702,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziMom.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-e2a05cdbf7e65273cb1405f1efc7cb8387f524e627896df07ad3f728d7bb945f",
-    "hash": "e2a05cdbf7e65273cb1405f1efc7cb8387f524e627896df07ad3f728d7bb945f"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziPalHub.cs3",
-    "status": 3,
-    "version": 29,
-    "name": "Ümitmod-turksinema31",
-    "internalName": "DiziPalHub",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "DiziPal Hub · Son Bölümler, 1592, 2225, DDiziPal ve Orjinal 15 kaynakları tek merkezde",
-    "fileSize": 242650,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/DiziPalHub.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-dbdc3c873c07758118ce656e50a23e43a0d2bad88b2caf66b39f6ed2cfefcb37"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziPalOriginal.cs3",
-    "status": 3,
-    "version": 10,
-    "name": "Ümitmod-turksinema32",
-    "internalName": "DiziPalOriginal",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Dizi Pal Original · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 244879,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziPal.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-355b9580b0106544f117a284b1204bbe76f977bb9662238b7c4c9669a35d3cdf"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziRella.cs3",
-    "status": 1,
-    "version": 11,
-    "name": "Ümitmod-turksinema33",
-    "internalName": "DiziRella",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "DiziRella · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144494,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizirella.net&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-b0556c1a50d277c5b1b8708f36b89f5d6f181c6b81f842fc4799fea4460866ec"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziWatch.cs3",
-    "status": 1,
-    "version": 12,
-    "name": "Ümitmod-turksinema34",
-    "internalName": "DiziWatch",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "DiziWatch · Anime ve Dizi sağlayıcısı",
-    "fileSize": 115657,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Anime",
-      "TvSeries"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=diziwatch.app&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-0bab56ffb74b70815f32a1570b4b375f0b8d7ecde3e986e9923fad10f85f61c4"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziYou.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "Ümitmod-turksinema35",
-    "internalName": "DiziYou",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Dizi You · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 115625,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.diziyou.one&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-cae5d8b46f89574196ae2c89f11d557be6cb7c88fe15248a3ae4c06c692c8ba5"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Dmax.cs3",
-    "status": 3,
-    "version": 1,
-    "name": "Ümitmod-turksinema36",
-    "internalName": "Dmax",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "DMAX · Belgesel, Macera, Canlı TV & Popüler Programlar (dmax.com.tr)",
-    "fileSize": 118158,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Documentary",
-      "TvSeries",
-      "Live"
-    ],
-    "iconUrl": "https://img-dmax.mncdn.com/dmaxcomtr_logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-416225bc23bb3197aca50c3ef499bc62d2c3ec41b3eae11f301a392cf6c460f1"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DmaxDrama.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema37",
-    "internalName": "DmaxDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "dmaxDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
-    "fileSize": 117082,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/dmaxDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-37185b1a6232bde5bac244f65a543f2a75e065cd7fd691afd90d5540e8cace3b"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Donkey.cs3",
-    "status": 1,
-    "version": 4,
-    "name": "Ümitmod-turksinema38",
-    "internalName": "Donkey",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Donkey · Ücretsiz yerli ve yabancı film, dizi ve trend akışları.",
-    "fileSize": 884909,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/donkey.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-bac4b1428572916d3b30723cd449862a56ac4f4dcfcf5591829ab5a173aef293"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DramaBox.cs3",
-    "status": 3,
-    "version": 23,
-    "name": "Ümitmod-turksinema39",
-    "internalName": "DramaBox",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "dboxDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
-    "fileSize": 128807,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/dboxDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-5707bc5e125d31f8819642c3057bf646643ca180021ade490c0ed72a90dec5d8"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DramaDunyam.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "Ümitmod-turksinema40",
-    "internalName": "DramaDunyam",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Drama Dünyam — Türkçe dublajlı ve altyazılı dikey kısa drama dizileri.",
-    "fileSize": 120886,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/dramadunyam.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-889ef6eec45d14b59a8e75bd40b218a475812683aebc2e0381e754fd390a0f61"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DramaFlix.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema41",
-    "internalName": "DramaFlix",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "DramaFlix · Türkçe kısa diziler, platformlar, türler, dublaj, altyazı ve hesap girişi.",
-    "fileSize": 118585,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/providers/DramaFlix.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-66f356a24928b5acbe9cafe19c0f19604a00b1de692a0a92d75b8e3c1aae969a"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DramaVakti.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema42",
-    "internalName": "DramaVakti",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "DramaVakti · Türkçe dublajlı ve altyazılı dikey kısa dizi ve mini drama akışları.",
-    "fileSize": 114170,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/dramavakti.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-9d928db32384ef587a686eb9bef2c0d5df6b7afb38489ce4d44c76f6dcd375ec"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/EloDrama.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "Ümitmod-turksinema43",
-    "internalName": "EloDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "eloDRAMA · Popüler dikey kısa diziler, Türkçe dublajlı ve altyazılı trend bölümler.",
-    "fileSize": 112794,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/eloDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-8d5cc6701d44985192ecec8b3a9b513a9f91043b7f5c3844ec7c705e8fc07871"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FilmIzzle.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Ümitmod-turksinema44",
-    "internalName": "FilmIzzle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "FilmIzzle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144474,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=filmizzle.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-dcb1493634acbe862a242a31418940ccc00fac5833ae9a28d7ccda30c5a5504f"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FilmMakinesi.cs3",
-    "status": 1,
-    "version": 11,
-    "name": "Ümitmod-turksinema45",
-    "internalName": "FilmMakinesi",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Film Makinesi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 126780,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.co&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-25de26daef9117c8cf8ef7897b8583ce4c0713a6bef70a55bb21d5ab0591021d",
-    "hash": "25de26daef9117c8cf8ef7897b8583ce4c0713a6bef70a55bb21d5ab0591021d"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FilmModu.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema46",
-    "internalName": "FilmModu",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Film Modu · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 116308,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/FilmModu.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-78c126c7fb5b34034da5fa5ac87dff3c424d156e71816314c40ffebc83b2422a"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FlickReels.cs3",
-    "status": 3,
-    "version": 2,
-    "name": "Ümitmod-turksinema47",
-    "internalName": "FlickReels",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "FlickReels — Türkçe ve çok dilli dikey kısa drama dizileri ve mini diziler.",
-    "fileSize": 116892,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "apiVersion": 1,
-    "fileHash": "sha256-36855268c2b2209f2b512bfc75d8a0720231c6f73b679bcd6880057ee3941632"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FlixNetwork.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Ümitmod-turksinema48",
-    "internalName": "FlixNetwork",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Flix Network · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 117673,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=flixnetwork.is&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-fabfd970e732bb705d7c1317c464b009f7cad3079fab3f4c327964998bbc13d5"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FreeDrama.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "Ümitmod-turksinema49",
-    "internalName": "FreeDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "freeDRAMA · 1080p Full HD dikey kısa diziler ve trend bölümler (FreeReels API).",
-    "fileSize": 116977,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/freeDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-d2685bb6b24e73bf5b9a0faeeee1ada54b69f0b7ee50c543306de5c93417d79c"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FullHDFilm.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "Ümitmod-turksinema50",
-    "internalName": "FullHDFilm",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Full H D Film · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 125574,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilm.us&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-024cbf262288fecd887d4b8f7ee4c6f24c3f1be0c79c3d15aada366ec2b3a6b6"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FullHDFilmizlesene.cs3",
-    "status": 1,
-    "version": 13,
-    "name": "Ümitmod-turksinema51",
-    "internalName": "FullHDFilmizlesene",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Full H D Filmizlesene · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144516,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.fullhdfilmizlesene.now&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-db8125c0bf58295ab9e95c3d72bdcdda3a0ccd49e00d7f51efa48d62f3b9f799",
-    "hash": "db8125c0bf58295ab9e95c3d72bdcdda3a0ccd49e00d7f51efa48d62f3b9f799"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/GreatDrama.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema52",
-    "internalName": "GreatDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "greatDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
-    "fileSize": 111870,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/greatDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-a6094f4b6903bbe31cd62bbfb106a2651793c47ad9a62aa0b66254b681a60b01"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HDFilmCehennemi.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema53",
-    "internalName": "HDFilmCehennemi",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "H D Film Cehennemi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130319,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi.nl&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-6d8c61f377633fceb74bae047c7ad1544a3c33b90e30e7d6037e2adf15b35ae0"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HDFilmDelisi.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Ümitmod-turksinema54",
-    "internalName": "HDFilmDelisi",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "H D Film Delisi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 160855,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmdelisi.one&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-937ba0a028f3946479c9bab7648e534f20c932d0e2e451e09fed473f250bcb67"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HDFilmizleBest.cs3",
-    "status": 3,
-    "version": 1,
-    "name": "Ümitmod-turksinema55",
-    "internalName": "HDFilmizleBest",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "H D Filmizle Best · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 119659,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmizle.best&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-6ccbc0cdebb86c25a0b29fffca28f03f0530bba279113179a907cc6b300250b5"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HDFilmIzleInk.cs3",
-    "status": 1,
-    "version": 11,
-    "name": "Ümitmod-turksinema56",
-    "internalName": "HDFilmIzleInk",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "HDFilmİzle Ink · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 138310,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-b24c5fe8b23fd83357d76b96c8f6f1756fee1b39bff3e4aef7bb770386fcbb31"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HDFilmIzleVip.cs3",
-    "status": 1,
-    "version": 11,
-    "name": "Ümitmod-turksinema57",
-    "internalName": "HDFilmIzleVip",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "HDFilmİzle Vip · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 138323,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.vip&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-448c6c4044a4932aeceaeea6826951c6bb215ada7e2bdb0b60dc724161984345"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HiDrama.cs3",
-    "status": 1,
-    "version": 4,
-    "name": "Ümitmod-turksinema58",
-    "internalName": "HiDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "hiDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
-    "fileSize": 116915,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/hiDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-39f9502880a6eb29bb55dd8cd39a1975009434fe0fd2eb0c09947cf4ea14bb48"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HintFilmIzle.cs3",
-    "status": 3,
-    "version": 2,
-    "name": "Ümitmod-turksinema59",
-    "internalName": "HintFilmIzle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "HintFilmİzle · En yeni Hint ve Asya filmleri & dizileri (hintfilmizle.com)",
-    "fileSize": 171066,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "AsianDrama"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/hintfilmizle_icon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-8441f077a02b6645ad66dad2d5e4f78d97399b8c2bb72e81228ce3dccc39dfa2"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/InatBox.cs3",
-    "status": 3,
-    "version": 9,
-    "name": "Ümitmod-turksinema60",
-    "internalName": "InatBox",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "İnatBox · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 155877,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/assets/inatbox.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-0ac9c975d4c5f9c03e16fe1cad681aebb8c299ea2c165b9780f7be6286386550"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/IzleOyna.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema61",
-    "internalName": "IzleOyna",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioKids · IzleOyna çizgi film kaynağı",
-    "fileSize": 109556,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=izleoyna.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-aaea1ad40d359bd4c378e77325f9993b4ccf7791f553842fa4738815d77ae812"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/JetFilmizle.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "Ümitmod-turksinema62",
-    "internalName": "JetFilmizle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Jet Filmizle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130434,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.app&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-37daed5175cc7c5adab05d12fde6df247bc78cfe0129ecc56bd10a8c6c1d0c0a",
-    "hash": "37daed5175cc7c5adab05d12fde6df247bc78cfe0129ecc56bd10a8c6c1d0c0a"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Konflix.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema63",
-    "internalName": "Konflix",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "KONFLİX · Güncel yerli ve yabancı filmler, diziler, animasyonlar ve özel yapımlar.",
-    "fileSize": 117990,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/konflix.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-eddac42738c8a1be6adb22fd42ed13d21b9aa8dcd2944f40d3fae85745591434"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/KultFilmler.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Ümitmod-turksinema64",
-    "internalName": "KultFilmler",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Kult Filmler · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 124424,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-27a9b2aa72436f29b5cbf39fc74e99b1554284de95fd639ae84cf27c0758f142"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/LiderFilmIzle.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "Ümitmod-turksinema65",
-    "internalName": "LiderFilmIzle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "LiderFilmİzle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144566,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=liderfilmizle.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-87cf678699a0f6563bc5cd3f8365165f6670c15f279471f5c1ac0d9f10dc69f4"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/LightFlix.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "Ümitmod-turksinema66",
-    "internalName": "LightFlix",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "LightFlix • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
-    "fileSize": 146398,
-    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/lightflix.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-7b5c9337953abf5f2e78263734e34361ebb6bbb988337c650c0a7a2849a4e9ab"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/LoveDrama.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "Ümitmod-turksinema67",
-    "internalName": "LoveDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "loveDRAMA · 1080p Full HD dikey kısa diziler ve romantik bölümler (Canlı Firebase RTDB).",
-    "fileSize": 112393,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/loveDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-085230c2a66e78626a9bc072a807c3324e30ca9546134322f558e591f26a11b2"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Mapple.cs3",
-    "status": 3,
-    "version": 3,
-    "name": "Ümitmod-turksinema68",
-    "internalName": "Mapple",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Mapple - Stream Movies, TV Shows & Anime in HD/4K (mapple.fun). Multi-source HLS streams.",
-    "fileSize": 140476,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "all",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/logos/mapple.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-c187063fd79a5ba32b8dbf48d5edfbb2f622b25bfc0f5140f1f0fd249763470d"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/McDrama.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "Ümitmod-turksinema69",
-    "internalName": "McDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "mcDRAMA · Micro Drama HD dikey kısa diziler ve mini seriler (Canlı Şifreli Gateway).",
-    "fileSize": 111936,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/mcDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-5b693e6497b99690a91686850d911cce7169168f96d66904253a09da92c12222"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MicroDrama.cs3",
-    "status": 3,
-    "version": 1,
-    "name": "Ümitmod-turksinema70",
-    "internalName": "MicroDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Micro Drama — ByteDance ShortPlay altyapılı popüler kısa drama dizileri.",
-    "fileSize": 112039,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "apiVersion": 1,
-    "fileHash": "sha256-1db4c3283f33e9c152de4a671e0206f2ef2242f83b1ee86e59212dc47b5663d7"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MiniDiziIzle.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema71",
-    "internalName": "MiniDiziIzle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Mini Dizi İzle — Türkçe dublajlı ve altyazılı mini dizi platformu.",
-    "fileSize": 115324,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/minidiziizle.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-4ef98c7136cd1bdc8cf399e03bd489d4dcf592623f592045b4d828ed912aa280"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MinikaCocuk.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema72",
-    "internalName": "MinikaCocuk",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioKids · Minika Çocuk resmî program ve video kataloğu",
-    "fileSize": 118179,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=minikacocuk.com.tr&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-77887ed54826c5ea2884f8a8d97cf795a12e4a7b323a48775adf005642ad8265"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MinikaGO.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema73",
-    "internalName": "MinikaGO",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioKids · Minika GO resmî program ve video kataloğu",
-    "fileSize": 118163,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=minikago.com.tr&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-323e62060ba00cf796c9011491c24fe86175a2167cfdf498521e7367cfea0996"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MinuteDrama.cs3",
-    "status": 3,
-    "version": 16,
-    "name": "Ümitmod-turksinema74",
-    "internalName": "MinuteDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "MinuteDrama — Türkçe altyazılı dikey kısa drama dizileri ve mini diziler.",
-    "fileSize": 122756,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "apiVersion": 1,
-    "fileHash": "sha256-caabb40082212fbb6d5738acac08e60c4a7e41d8a8651e3c3e7b176bb66c9eb8"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MoreShort.cs3",
-    "status": 3,
-    "version": 1,
-    "name": "Ümitmod-turksinema75",
-    "internalName": "MoreShort",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "MoreShort - Türkçe ve İngilizce dikey kısa drama dizileri.",
-    "fileSize": 115230,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "apiVersion": 1,
-    "fileHash": "sha256-93fc8c47e233328e00bbf3c45ad336443eafb59985b7ecde56f677e7ac53408d"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MtDrama.cs3",
-    "status": 1,
-    "version": 4,
-    "name": "Ümitmod-turksinema76",
-    "internalName": "MtDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "mtDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
-    "fileSize": 114687,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/mtDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-a7e24bd6976f0b2cbef85e7d83a0959e8b81fd9cc3f581ac08de905f09cfb108"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MuseDrama.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "Ümitmod-turksinema77",
-    "internalName": "MuseDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "muse drama — Türkçe altyazılı dikey kısa drama dizileri ve mini diziler.",
-    "fileSize": 120474,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/musedrama.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-2c42e03509c3318019ff0f951289aa2e4b8a22a5ba974f419ea9951f56fde1fc"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MyDrama.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "Ümitmod-turksinema78",
-    "internalName": "MyDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "My Drama — Türkçe altyazılı dikey kısa drama ve romantizm dizileri.",
-    "fileSize": 120725,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/mydrama.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-70ef5fd28610eb3168b680937bdc88fee07fe2f4457b1e0ca5235d5379fc85a3"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/NetFilmizle.cs3",
-    "status": 3,
-    "version": 1,
-    "name": "Ümitmod-turksinema79",
-    "internalName": "NetFilmizle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Net Filmizle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 129706,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=netfilmizle.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-a53fe1cd5f1a91d855cf57f3f86ce94b8ae33d2b1b4e94c70aafb9b5166ad0f7"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/NetTV.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema80",
-    "internalName": "NetTV",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Net TV · Canlı TV, Ulusal, Spor, Sinema ve popüler diziler (Adnan4161 & Aksaçlı).",
-    "fileSize": 118830,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Live",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/nettv.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-d5c63bcf58b0ff575002405fc63ec51a9ae5f6c240e9c814902c6eae90e2e770"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/NewTVLive.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema81",
-    "internalName": "NewTVLive",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "NewTV Live · Canlı TV, Türk kanalları, spor, sinema & ulusal yayınlar.",
-    "fileSize": 131129,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/newtvlive.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-6bbc49474e7499b7eac1f89883b714dd581ba55bcc1f20e22a3bc6a2dbbd09dc"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/OiDrama.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "Ümitmod-turksinema82",
-    "internalName": "OiDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "oiDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
-    "fileSize": 116998,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/oiDRAMA.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-6c616d21de2a1f8e4b4a4c1a7c24fcad5ce780e0809e5d54878d2d76ee795258"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/OnePaceTR.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema83",
-    "internalName": "OnePaceTR",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "One Pace TR · Manga temposuna sadık, dolgu bölümlerden arındırılmış One Piece Türkçe serisi (35 Ark & Güncel Bölümler).",
-    "fileSize": 117562,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Anime",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/onepacetr.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-0600b9511aa2c605f5f64d033939c70a37f2f186477ac10db8b231f41bb18ec2"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/PowerSinema.cs3",
-    "status": 3,
-    "version": 1,
-    "name": "Ümitmod-turksinema84",
-    "internalName": "PowerSinema",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Power Sinema · 9.000+ Yerli & Yabancı Sinema, Animasyon ve Seri Filmler",
-    "fileSize": 133151,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "AnimeMovie",
-      "Documentary"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-ea899d0a65a5f0ae5df2f6a1d7a3bdd8d09fc3dec9c7145fca0dfe78cec89806"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/RareFilmm.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Ümitmod-turksinema85",
-    "internalName": "RareFilmm",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Rare Filmm · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 118390,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-164d52bbfcd15eff6d7ada84a752274dccab4e58f175623c35836bdd56048e25"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/RecTV.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Ümitmod-turksinema86",
-    "internalName": "RecTV",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "RecTV · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 152230,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/assets/rectv.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-25dffa28d08afd8eef06ab8cb7a50f93b4338b75bde6eb1b9be6bf9959466ae6"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SelcukFlix.cs3",
-    "status": 1,
-    "version": 9,
-    "name": "Ümitmod-turksinema87",
-    "internalName": "SelcukFlix",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "SelcukFlix · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 303714,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-469ebf6b1ec9469fc3aa9b748afcf3f6bfaeaa9147911466d85231ccb3b78989"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SetFilmIzle.cs3",
-    "status": 1,
-    "version": 11,
-    "name": "Ümitmod-turksinema88",
-    "internalName": "SetFilmIzle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Set Film Izle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130485,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.setfilmizle.ltd&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-0eb6e5bd3f11ce20cd861be7ad1ca9a6c6eb05a92d7471116bebde0443510a76"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SevenReels.cs3",
-    "status": 1,
-    "version": 4,
-    "name": "Ümitmod-turksinema89",
-    "internalName": "SevenReels",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "7Reels • 4K Direct Master Stream Router (VidFast, VidCore, VixSrc)",
-    "fileSize": 138286,
-    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/7reels.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-28149d54b73d03ad9e48f84dd18a0d6cc413e1609431702f1d2df36b22c42b52"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SezonlukDizi.cs3",
-    "status": 3,
-    "version": 10,
-    "name": "Ümitmod-turksinema90",
-    "internalName": "SezonlukDizi",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Sezonluk Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130333,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-00628268938cc1a12e4ac791d5a79dc6a7070ff517949b0445c882b2fc0a0c1d"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Shortizle.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "Ümitmod-turksinema91",
-    "internalName": "Shortizle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Shortizle — Türkçe altyazılı ve dublajlı kısa ve mini diziler.",
-    "fileSize": 121742,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/shortizle.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-c6ca941a936abd4393a22bcdcdd41754ee7fc65f52263fa192a200e8ff5d9177"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/ShortMax.cs3",
-    "status": 3,
-    "version": 5,
-    "name": "Ümitmod-turksinema92",
-    "internalName": "ShortMax",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "ShortMax – Türkçe dublajlı ve altyazılı dikey kısa drama dizileri ve mini diziler.",
-    "fileSize": 113993,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "apiVersion": 1,
-    "fileHash": "sha256-f81ca6d909c259e4a77323c4b262331cb34f4cb73e3b624da2f73512d958c771"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/ShortsWave.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema93",
-    "internalName": "ShortsWave",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "ShortsWave — Dikey kısa drama dizileri, popüler mini seriler ve zengin drama arşivi.",
-    "fileSize": 115619,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/shortswave.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-0436ad114d068c60629576f5750b84259a0cc8c5e0464b57f2e0104f39fad76f"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/ShotShort.cs3",
-    "status": 3,
-    "version": 2,
-    "name": "Ümitmod-turksinema94",
-    "internalName": "ShotShort",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Shot Short — Türkçe altyazılı dikey kısa drama dizileri ve mini diziler.",
-    "fileSize": 122549,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "apiVersion": 1,
-    "fileHash": "sha256-819b3fb3a69a8bcdf94abf2ec4ac726cd7b4b2c9b92597240e6f407cdef0d9b8"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SinemaCX.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema95",
-    "internalName": "SinemaCX",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Sinema C X · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 114924,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-ade67c1f7fc7c4bab6e38d368bee457f16fc7fd69331fb39b472bd81c4de4826"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SinemaGG.cs3",
-    "status": 3,
-    "version": 2,
-    "name": "Ümitmod-turksinema96",
-    "internalName": "SinemaGG",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "SinemaGG · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 116216,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-06c27c9adea1165686d24aa58e5b198f4e6dd144d9ecd635371cf323f35b519a"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Sinemakolik.cs3",
-    "status": 3,
-    "version": 1,
-    "name": "Ümitmod-turksinema97",
-    "internalName": "Sinemakolik",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Sinemakolik · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 128053,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemakolik.com&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-38b3bd3284baaee2fd5d090a660145123efe990c0a6a5a88c05ca1682e11b15e"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SinemaTV.cs3",
-    "status": 1,
-    "version": 9,
-    "name": "Ümitmod-turksinema98",
-    "internalName": "SinemaTV",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "SinemaTV · Azərbaycan və xarici filmlər, seriallar və cizgi filmləri.",
-    "fileSize": 139997,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "language": "az",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Cartoon"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/sinematv.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-5a315919b5d8996e811d6a0c9a2eb61821d5b44b97875374f99de2e33391bbaf"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SportsReplay.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "Ümitmod-turksinema99",
-    "internalName": "SportsReplay",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Sports Replay · Formula 1, MotoGP, Futbol, NFL ve Spor Arşivi maç ve yarış tekrarları.",
-    "fileSize": 145474,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Live",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/sports.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-917fec572c32daf5ac0b94b1f2fda9e5a4bb8ea56efcf905846afcc57cd79762"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/StardustTV.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema100",
-    "internalName": "StardustTV",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "StardustTV — Popüler mini diziler, romantik ve mafya temalı kısa bölümlü dramalar.",
-    "fileSize": 116807,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/stardusttv.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-f15b9c1e943f418eea5f2cfd9f5eefca3d175f255316c4ec3334e060a9c30ba1"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Tlctr.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Ümitmod-turksinema101",
-    "internalName": "Tlctr",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Tlctr · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 113323,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-540b6a66b052badcdb1a3fdcdb3363491ca9c709995579d9a3cdb3cbbadfd963"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/TrAnimeIzle.cs3",
-    "status": 1,
-    "version": 4,
-    "name": "Ümitmod-turksinema102",
-    "internalName": "TrAnimeIzle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "TrAnimeİzle · Türkiye'nin en popüler anime izleme platformu",
-    "fileSize": 117155,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "iconUrl": "https://www.tranimeizle.live/favicon.ico",
-    "apiVersion": 1,
-    "fileHash": "sha256-26083e697666be23cb0869e2157a2a2be54817457bc7a54ff0f41f61b338e8d9"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/TrDiziIzle.cs3",
-    "status": 1,
-    "version": 9,
-    "name": "Ümitmod-turksinema103",
-    "internalName": "TrDiziIzle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "TrDiziİzle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144430,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-94a7bf747877cdbb040f0e63f81be48f9ddf03392f826089acb1d2dd70e5fefe"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/TRSesliKitap.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema104",
-    "internalName": "TRSesliKitap",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "TR Sesli Kitap · Türkçe sesli kitaplar, romanlar, klasik eserler ve radyo tiyatrosu arşivi.",
-    "fileSize": 110060,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AudioBook",
-      "Podcast"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/trseslikitap.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-af39d42e8205a027bbd0e339e19a5edda3f2c7bf5564e4af74cf0aa106733a40"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/TryDrama.cs3",
-    "status": 1,
-    "version": 20,
-    "name": "Ümitmod-turksinema105",
-    "internalName": "TryDrama",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "TryDrama · Türkçe dublajlı ve altyazılı dikey kısa drama dizileri.",
-    "fileSize": 125178,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/trdrama.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-0f612ac1bf7daf25b5654be85fafdeaa6de804d1a0b95108c2f598bcad547222"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/TurkceCizgiFilmArsivi.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema106",
-    "internalName": "TurkceCizgiFilmArsivi",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioKids · Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
-    "fileSize": 115472,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-556d4706828c0be6161a081204984dcb5aa9d38f5a964477b9674a007de33638"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Velarium.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "Ümitmod-turksinema107",
-    "internalName": "Velarium",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Velarium • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
-    "fileSize": 146431,
-    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/velarium.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-5a221b247e8b919774b87b6c910da32f8820dafcefc4f77919ef128b5858c0c1"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/VibeShort.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema108",
-    "internalName": "VibeShort",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "VibeShort · Türkçe dublajlı ve altyazılı dikey kısa drama dizileri.",
-    "fileSize": 115723,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/vibeshort.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-b59915f285421f328c63b0b6e75a53232600da89c65846c6c871848fc83ddf2e"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Watch2Movies.cs3",
-    "status": 3,
-    "version": 8,
-    "name": "Ümitmod-turksinema109",
-    "internalName": "Watch2Movies",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Watch2 Movies · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 121627,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=movies2watch.watch&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-fca0cfefa18cf0e9e03c0d220f66b61c8b194e22af78eb784e350104f71a548e"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/WebteIzle.cs3",
-    "status": 3,
-    "version": 16,
-    "name": "Ümitmod-turksinema110",
-    "internalName": "WebteIzle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Webte Izle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 124649,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle3.xyz&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-d9f1b031cecf5b9740ef530c679ab31308971bea21a1d4f90ea1f8e45c7449c8"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Wfilmizle.cs3",
-    "status": 3,
-    "version": 2,
-    "name": "Ümitmod-turksinema111",
-    "internalName": "Wfilmizle",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Wfilmizle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 118968,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=wfilmizle.click&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-8596708419a63fe973055feaed0a802c8494bf952fa45eaeb220e8bb8e23d885",
-    "hash": "8596708419a63fe973055feaed0a802c8494bf952fa45eaeb220e8bb8e23d885"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/WioCinema.cs3",
-    "status": 3,
-    "version": 13,
-    "name": "Ümitmod-turksinema112",
-    "internalName": "WioCinema",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Global movie and series providers with TMDB/IMDb catalog matching.",
-    "fileSize": 2506949,
-    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-8cebd73efa1d56f367a8457b874ce8fa5bfc1a02d570e25c8861a13353bb6ced"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/WioIPTVPanels.cs3",
-    "status": 3,
-    "version": 2,
-    "name": "Ümitmod-turksinema113",
-    "internalName": "WioIPTVPanels",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioIPTVPanels - Tüm Türk Ulusal, Türk Spor ve Dünya Spor Kanalları (Eagle, 8kGold, Spor 20x, World Sport çoklu yayın alternatifleri)",
-    "fileSize": 150087,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-5b0d766add191f9600cca0d348b3702583ff1d0b4ff09cc6cd476a872a6a28a0"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/WioShort.cs3",
-    "status": 1,
-    "version": 6,
-    "name": "Ümitmod-turksinema114",
-    "internalName": "WioShort",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioShort · Dikey kısa dizi ve mini drama Türkçe dublaj/altyazılı akışları.",
-    "fileSize": 117570,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-83734ae25c622b8abe09773ba562bb6804c216b71aabfa27d0e19065e8c0b702"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/WioSpor.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Ümitmod-turksinema115",
-    "internalName": "WioSpor",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioSpor · Formula 1, MotoGP, Futbol, NFL ve Spor Arşivi tek eklentide.",
-    "fileSize": 145620,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "tr",
-    "tvTypes": [
-      "Live",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/wiospor.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-40e0cb4fa9f8963653dfd4bd08cdd317f29090777e648a8ca34deed54844fbf7"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/YabanciDizi.cs3",
-    "status": 3,
-    "version": 7,
-    "name": "Ümitmod-turksinema116",
-    "internalName": "YabanciDizi",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "Yabanci Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144493,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=yabancidizi.news&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-761719ee139e2a0a287f4fcbd24cc44f345488cfe0b7dcf9842c470d370f851d"
-  },
-  {
-    "name": "Ümitmod-turksinema117",
-    "internalName": "Anizium",
-    "version": 3,
-    "status": 1,
-    "fileSize": 136137,
-    "fileHash": "sha256-cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
-    "hash": "cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Anizium.cs3",
-    "description": "Yeşilçam TV · Klasik Türk Sineması, Kemal Sunal, Cüneyt Arkın arşivi",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=128",
-    "tvTypes": [
-      "Movie"
-    ],
-    "language": "tr",
-    "authors": [
-      "Umitmod"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "apiVersion": 1
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Youku.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Ümitmod-turksinema118",
-    "internalName": "Youku",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "YOUKU (优酷) — Popüler Çin ve Asya dizileri, tarihi ve romantik kısa diziler (Türkçe/İngilizce altyazılı).",
-    "fileSize": 117630,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "language": "zh",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/youku.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-764870b983df49ee5e7dd31a806da6bb65381ca224a8ea5336c00e813d3fbf0c"
-  },
-  {
     "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/ozel-mirror/EnglishW.cs3",
     "status": 1,
     "version": 22,
@@ -17299,5 +14740,2564 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yoturkish.to",
     "apiVersion": 1,
     "fileHash": "sha256-04f17302b6995b4538477d2e9fd2783b920acec8e88882129960ce42d22ddc51"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/AileTV.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Ümitmod-turksinema1",
+    "internalName": "AileTV",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Aile TV · hakankara (Forum Sinetech) canlı IPTV eklentisi. Canlı spor, ulusal ve seçilebilir kategoriler.",
+    "fileSize": 124979,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/ailetv.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a1343043abbe0e5ea358965c0605ef33cd433bb9ee3c534f8dbf6947e9b6f283"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/AltiYuzAltmisAltiFilmIzle.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema2",
+    "internalName": "AltiYuzAltmisAltiFilmIzle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Alti Yuz Altmis Alti Film Izle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 111863,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/AltiYuzAltmisAltiFilmIzle.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a414e36c4634e90b9d8aabd717267e8cdd83b4bfb0399ae9fd823170b514dd9f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/AniArsiv.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema3",
+    "internalName": "AniArsiv",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "AniArşiv · Güncel ve klasik anime arşivi, Türkçe altyazı",
+    "fileSize": 115289,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://aniarsiv.com/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-61ee5a97c0f4284dde125323050cbce9a25b9a4948c20ab92b1feb947fa9d369"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/AnizmProvider.cs3",
+    "status": 1,
+    "version": 24,
+    "name": "Ümitmod-turksinema4",
+    "internalName": "AnizmProvider",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Anizm (anizm.com.tr) · Türkçe altyazılı anime sağlayıcısı",
+    "fileSize": 118266,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://anizm.com.tr/images/logo_128x128.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-9b6c81bd580ab58955ebabceb85a0cd4a714c3685e296d91770e72c90122af08"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/ArcanaDrama.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema5",
+    "internalName": "ArcanaDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Arcana Drama · Asya mini dizileri, popüler dikey dramalar ve Türkçe altyazılı içerikler.",
+    "fileSize": 119915,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/arcanadrama.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3dc7cbe56a0c4907ccd352a788bcf0a45c0198e32086ea89861634713ce99330"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/AsidbDrama.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema6",
+    "internalName": "AsidbDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "asidbRAMA · Soda Reels popüler dikey kısa drama dizileri ve trend bölümler.",
+    "fileSize": 112371,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/asidbDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3c0434ecd98218a7e97c267e71d1b4e28c9f0e6acc2b30a48b3e9b16c1d266b3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/BelgeselX.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "Ümitmod-turksinema7",
+    "internalName": "BelgeselX",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Belgesel X · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 150744,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-6f94e81eafdc4ee0ed9b5212e8c1134143dd11aa8be0df506b717073d7c3e8bf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/BingeBang.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "Ümitmod-turksinema8",
+    "internalName": "BingeBang",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "BingeBang - Film ve Dizi Portali (bingebang.st). 4K Ultra HD ve Full HD HLS akislari.",
+    "fileSize": 131397,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "all",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://bingebang.st/icon-512.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-aecd055fdfe21f77d1fe7ed67273fc78d38ace4e051c026ab508681ffd4f0a2b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Catcast.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema9",
+    "internalName": "Catcast",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Catcast TV · Sadece Türkçe Canlı Kanallar (Ulusal, Haber, Sinema, Dizi, Spor, Müzik, Çocuk, Belgesel)",
+    "fileSize": 129464,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/catcast.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-402ec976101d70a8c89f9e0bd2407e99342ad3da18590675ce2202480d965253"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CineCat.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "Ümitmod-turksinema10",
+    "internalName": "CineCat",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Cinecat · Dizi & Film Portalı (cinecat.eu)",
+    "fileSize": 829817,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "all",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://cinecat.eu/android-chrome-192x192.png?v=3",
+    "apiVersion": 1,
+    "fileHash": "sha256-3b4fbc04573ed411799d1602d8bed7837a6c04b96341b9e1c6c34133f2657ca2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CineSimkl.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Ümitmod-turksinema11",
+    "internalName": "CineSimkl",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "CineSimkl · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 829282,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=simkl.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-24ee8de629379b568e99e719114638a63086932bb2292ee2deab5a1b940a582c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiDiziNet.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "Ümitmod-turksinema12",
+    "internalName": "CizgiDiziNet",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioKids · ÇizgiDizi.net çizgi dizi arşivi",
+    "fileSize": 140000,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiFilmIzleInfo.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema13",
+    "internalName": "CizgiFilmIzleInfo",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioKids · Cizgifilmizle.info çizgi film arşivi",
+    "fileSize": 113481,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilmizle.info&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-dffed30514a83bf6bf8913ad13f5fa6c0c12b9773f887c8df91aa61838cb39cb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiFilmTv.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema14",
+    "internalName": "CizgiFilmTv",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioKids · Cizgifilm.tv çizgi film kataloğu",
+    "fileSize": 113197,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilm.tv&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-975d43e40715019f3c83cff247d5b9873d52cfffe634818cdae530364d91cf49"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiMax.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "Ümitmod-turksinema15",
+    "internalName": "CizgiMax",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Cizgi Max · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 147265,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-50a1a08fe9e20915bb08d9c8d36b4348f37a8b9e8e682d819e9c7fb5befa1a9f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiPortal.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Ümitmod-turksinema16",
+    "internalName": "CizgiPortal",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioKids · Çizgi Portal çizgi dizi ve film kaynağı",
+    "fileSize": 113709,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgiportal.net&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-fcefb77f15800dbe3914241ab657ff7d852b5a0ccaab1b6eceece3538ac2d06e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiSite.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema17",
+    "internalName": "CizgiSite",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioKids · cizgi.site Türkçe çizgi film kaynağı",
+    "fileSize": 112073,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgi.site&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-ccbbb47837d55a7eeb9f74a4ab50ea8d594105817b5a26ce70dd7141965cd0a8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CizgiVeDizi.cs3",
+    "status": 1,
+    "version": 27,
+    "name": "Ümitmod-turksinema18",
+    "internalName": "CizgiVeDizi",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Çizgi, anime, dizi ve film kataloğu; güncel merkez player ve bölüm kaynaklarını çözer.",
+    "fileSize": 142328,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://cizgivedizi.net/Logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-2c31d7b5669cb19d7604ad0c9c689ad00f7726767425abd42b75d197978079ef"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/ClipBox.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Ümitmod-turksinema19",
+    "internalName": "ClipBox",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Clip Box · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 835670,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/ClipBox.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-4c9aeeb4e4639ed7f6ca69892fd413f9e29b1604b827cd6081fee32b8babea38"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CNCVerseDisneyPlus.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema20",
+    "internalName": "CNCVerseDisneyPlus",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Disney Plus · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 154867,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-040e14fd44bc63953b758c4a0ac548df80122073b632506638f7226e07d5e769"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CNCVerseNetflix.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema21",
+    "internalName": "CNCVerseNetflix",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Netflix Mirror · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 154888,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-e2fc1fadfb5a5b3fc7b792cbf839950ece19980e3f5ea2985fc52ff7d5ee99eb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/CNCVersePrimeVideo.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema22",
+    "internalName": "CNCVersePrimeVideo",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Prime Video Mirror · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 154885,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-df69cc7d53c6f25375ee3ab3e09e49ff23f17caf232f7aecddb36928c6043099"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DDizi.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema23",
+    "internalName": "DDizi",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "D Dizi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 117801,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.ddizi.tel&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-7e5ae25f4cb18f0a9f80804b8950a7cb490c45d4039111748a32e68d568b3ea3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DDiziAlternatif.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema24",
+    "internalName": "DDiziAlternatif",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "D Dizi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 125140,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.ddizi.tel&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-add4afab495d90552457e036778158838273b0bf28ee3b789392bc2653c62ae8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziBal.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema25",
+    "internalName": "DiziBal",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "DiziBal · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144432,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-1d9e3fd4f293fc3eb092e087227e46dcbff67d6791cbd8e48314b3ff0375dff2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziBol.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema26",
+    "internalName": "DiziBol",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "DiziBol · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144467,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizibol.org&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-c830d713f2cbbfa245dfbb64093dabd69a527d02ce5e3cd204b09a49a2f7060f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziBox.cs3",
+    "status": 3,
+    "version": 11,
+    "name": "Ümitmod-turksinema27",
+    "internalName": "DiziBox",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Dizi Box · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 128412,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizibox.live&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-ee586020947ae3d2869b9915b9212023d2e755fd0ce11cc01725cf8decd03c70"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziFilmIzle.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema28",
+    "internalName": "DiziFilmIzle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "DiziFilmİzle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144486,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziFilmIzle.jpg",
+    "apiVersion": 1,
+    "fileHash": "sha256-a60a025d693fbe0c718dbd72c0a0bcdeecc7235ed686d0bfa3f77af172cfb493"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Dizilla.cs3",
+    "status": 1,
+    "version": 18,
+    "name": "Ümitmod-turksinema29",
+    "internalName": "Dizilla",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Dizilla · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 276857,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.club&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-41fb36a2557a45666a5392b0fcb895838010db04941875e008f940ff130badf2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziMom.cs3",
+    "status": 1,
+    "version": 13,
+    "name": "Ümitmod-turksinema30",
+    "internalName": "DiziMom",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Dizi Mom · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 138702,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziMom.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-e2a05cdbf7e65273cb1405f1efc7cb8387f524e627896df07ad3f728d7bb945f",
+    "hash": "e2a05cdbf7e65273cb1405f1efc7cb8387f524e627896df07ad3f728d7bb945f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziPalHub.cs3",
+    "status": 3,
+    "version": 29,
+    "name": "Ümitmod-turksinema31",
+    "internalName": "DiziPalHub",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "DiziPal Hub · Son Bölümler, 1592, 2225, DDiziPal ve Orjinal 15 kaynakları tek merkezde",
+    "fileSize": 242650,
+    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/DiziPalHub.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-dbdc3c873c07758118ce656e50a23e43a0d2bad88b2caf66b39f6ed2cfefcb37"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziPalOriginal.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "Ümitmod-turksinema32",
+    "internalName": "DiziPalOriginal",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Dizi Pal Original · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 244879,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziPal.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-355b9580b0106544f117a284b1204bbe76f977bb9662238b7c4c9669a35d3cdf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziRella.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "Ümitmod-turksinema33",
+    "internalName": "DiziRella",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "DiziRella · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144494,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizirella.net&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-b0556c1a50d277c5b1b8708f36b89f5d6f181c6b81f842fc4799fea4460866ec"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziWatch.cs3",
+    "status": 1,
+    "version": 12,
+    "name": "Ümitmod-turksinema34",
+    "internalName": "DiziWatch",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "DiziWatch · Anime ve Dizi sağlayıcısı",
+    "fileSize": 115657,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=diziwatch.app&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-0bab56ffb74b70815f32a1570b4b375f0b8d7ecde3e986e9923fad10f85f61c4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DiziYou.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "Ümitmod-turksinema35",
+    "internalName": "DiziYou",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Dizi You · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 115625,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.diziyou.one&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-cae5d8b46f89574196ae2c89f11d557be6cb7c88fe15248a3ae4c06c692c8ba5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Dmax.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "Ümitmod-turksinema36",
+    "internalName": "Dmax",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "DMAX · Belgesel, Macera, Canlı TV & Popüler Programlar (dmax.com.tr)",
+    "fileSize": 118158,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Documentary",
+      "TvSeries",
+      "Live"
+    ],
+    "iconUrl": "https://img-dmax.mncdn.com/dmaxcomtr_logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-416225bc23bb3197aca50c3ef499bc62d2c3ec41b3eae11f301a392cf6c460f1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DmaxDrama.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema37",
+    "internalName": "DmaxDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "dmaxDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
+    "fileSize": 117082,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/dmaxDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-37185b1a6232bde5bac244f65a543f2a75e065cd7fd691afd90d5540e8cace3b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Donkey.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Ümitmod-turksinema38",
+    "internalName": "Donkey",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Donkey · Ücretsiz yerli ve yabancı film, dizi ve trend akışları.",
+    "fileSize": 884909,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/donkey.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-bac4b1428572916d3b30723cd449862a56ac4f4dcfcf5591829ab5a173aef293"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DramaBox.cs3",
+    "status": 3,
+    "version": 23,
+    "name": "Ümitmod-turksinema39",
+    "internalName": "DramaBox",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "dboxDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
+    "fileSize": 128807,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/dboxDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-5707bc5e125d31f8819642c3057bf646643ca180021ade490c0ed72a90dec5d8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DramaDunyam.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Ümitmod-turksinema40",
+    "internalName": "DramaDunyam",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Drama Dünyam — Türkçe dublajlı ve altyazılı dikey kısa drama dizileri.",
+    "fileSize": 120886,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/dramadunyam.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-889ef6eec45d14b59a8e75bd40b218a475812683aebc2e0381e754fd390a0f61"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DramaFlix.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema41",
+    "internalName": "DramaFlix",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "DramaFlix · Türkçe kısa diziler, platformlar, türler, dublaj, altyazı ve hesap girişi.",
+    "fileSize": 118585,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/providers/DramaFlix.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-66f356a24928b5acbe9cafe19c0f19604a00b1de692a0a92d75b8e3c1aae969a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/DramaVakti.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema42",
+    "internalName": "DramaVakti",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "DramaVakti · Türkçe dublajlı ve altyazılı dikey kısa dizi ve mini drama akışları.",
+    "fileSize": 114170,
+    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/dramavakti.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-9d928db32384ef587a686eb9bef2c0d5df6b7afb38489ce4d44c76f6dcd375ec"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/EloDrama.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Ümitmod-turksinema43",
+    "internalName": "EloDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "eloDRAMA · Popüler dikey kısa diziler, Türkçe dublajlı ve altyazılı trend bölümler.",
+    "fileSize": 112794,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/eloDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8d5cc6701d44985192ecec8b3a9b513a9f91043b7f5c3844ec7c705e8fc07871"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FilmIzzle.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Ümitmod-turksinema44",
+    "internalName": "FilmIzzle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "FilmIzzle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144474,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=filmizzle.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-dcb1493634acbe862a242a31418940ccc00fac5833ae9a28d7ccda30c5a5504f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FilmMakinesi.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "Ümitmod-turksinema45",
+    "internalName": "FilmMakinesi",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Film Makinesi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 126780,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.co&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-25de26daef9117c8cf8ef7897b8583ce4c0713a6bef70a55bb21d5ab0591021d",
+    "hash": "25de26daef9117c8cf8ef7897b8583ce4c0713a6bef70a55bb21d5ab0591021d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FilmModu.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema46",
+    "internalName": "FilmModu",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Film Modu · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 116308,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/FilmModu.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-78c126c7fb5b34034da5fa5ac87dff3c424d156e71816314c40ffebc83b2422a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FlickReels.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "Ümitmod-turksinema47",
+    "internalName": "FlickReels",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "FlickReels — Türkçe ve çok dilli dikey kısa drama dizileri ve mini diziler.",
+    "fileSize": 116892,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "apiVersion": 1,
+    "fileHash": "sha256-36855268c2b2209f2b512bfc75d8a0720231c6f73b679bcd6880057ee3941632"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FlixNetwork.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Ümitmod-turksinema48",
+    "internalName": "FlixNetwork",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Flix Network · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 117673,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=flixnetwork.is&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-fabfd970e732bb705d7c1317c464b009f7cad3079fab3f4c327964998bbc13d5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FreeDrama.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Ümitmod-turksinema49",
+    "internalName": "FreeDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "freeDRAMA · 1080p Full HD dikey kısa diziler ve trend bölümler (FreeReels API).",
+    "fileSize": 116977,
+    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/freeDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d2685bb6b24e73bf5b9a0faeeee1ada54b69f0b7ee50c543306de5c93417d79c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FullHDFilm.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "Ümitmod-turksinema50",
+    "internalName": "FullHDFilm",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Full H D Film · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 125574,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilm.us&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-024cbf262288fecd887d4b8f7ee4c6f24c3f1be0c79c3d15aada366ec2b3a6b6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/FullHDFilmizlesene.cs3",
+    "status": 1,
+    "version": 13,
+    "name": "Ümitmod-turksinema51",
+    "internalName": "FullHDFilmizlesene",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Full H D Filmizlesene · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144516,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.fullhdfilmizlesene.now&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-db8125c0bf58295ab9e95c3d72bdcdda3a0ccd49e00d7f51efa48d62f3b9f799",
+    "hash": "db8125c0bf58295ab9e95c3d72bdcdda3a0ccd49e00d7f51efa48d62f3b9f799"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/GreatDrama.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema52",
+    "internalName": "GreatDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "greatDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
+    "fileSize": 111870,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/greatDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a6094f4b6903bbe31cd62bbfb106a2651793c47ad9a62aa0b66254b681a60b01"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HDFilmCehennemi.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema53",
+    "internalName": "HDFilmCehennemi",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "H D Film Cehennemi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 130319,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi.nl&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-6d8c61f377633fceb74bae047c7ad1544a3c33b90e30e7d6037e2adf15b35ae0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HDFilmDelisi.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Ümitmod-turksinema54",
+    "internalName": "HDFilmDelisi",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "H D Film Delisi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 160855,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmdelisi.one&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-937ba0a028f3946479c9bab7648e534f20c932d0e2e451e09fed473f250bcb67"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HDFilmizleBest.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "Ümitmod-turksinema55",
+    "internalName": "HDFilmizleBest",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "H D Filmizle Best · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 119659,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmizle.best&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-6ccbc0cdebb86c25a0b29fffca28f03f0530bba279113179a907cc6b300250b5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HDFilmIzleInk.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "Ümitmod-turksinema56",
+    "internalName": "HDFilmIzleInk",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "HDFilmİzle Ink · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 138310,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-b24c5fe8b23fd83357d76b96c8f6f1756fee1b39bff3e4aef7bb770386fcbb31"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HDFilmIzleVip.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "Ümitmod-turksinema57",
+    "internalName": "HDFilmIzleVip",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "HDFilmİzle Vip · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 138323,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.vip&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-448c6c4044a4932aeceaeea6826951c6bb215ada7e2bdb0b60dc724161984345"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HiDrama.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Ümitmod-turksinema58",
+    "internalName": "HiDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "hiDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
+    "fileSize": 116915,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/hiDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-39f9502880a6eb29bb55dd8cd39a1975009434fe0fd2eb0c09947cf4ea14bb48"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/HintFilmIzle.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "Ümitmod-turksinema59",
+    "internalName": "HintFilmIzle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "HintFilmİzle · En yeni Hint ve Asya filmleri & dizileri (hintfilmizle.com)",
+    "fileSize": 171066,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/hintfilmizle_icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8441f077a02b6645ad66dad2d5e4f78d97399b8c2bb72e81228ce3dccc39dfa2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/InatBox.cs3",
+    "status": 3,
+    "version": 9,
+    "name": "Ümitmod-turksinema60",
+    "internalName": "InatBox",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "İnatBox · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 155877,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/assets/inatbox.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-0ac9c975d4c5f9c03e16fe1cad681aebb8c299ea2c165b9780f7be6286386550"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/IzleOyna.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema61",
+    "internalName": "IzleOyna",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioKids · IzleOyna çizgi film kaynağı",
+    "fileSize": 109556,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=izleoyna.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-aaea1ad40d359bd4c378e77325f9993b4ccf7791f553842fa4738815d77ae812"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/JetFilmizle.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "Ümitmod-turksinema62",
+    "internalName": "JetFilmizle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Jet Filmizle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 130434,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.app&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-37daed5175cc7c5adab05d12fde6df247bc78cfe0129ecc56bd10a8c6c1d0c0a",
+    "hash": "37daed5175cc7c5adab05d12fde6df247bc78cfe0129ecc56bd10a8c6c1d0c0a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Konflix.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema63",
+    "internalName": "Konflix",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "KONFLİX · Güncel yerli ve yabancı filmler, diziler, animasyonlar ve özel yapımlar.",
+    "fileSize": 117990,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/konflix.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-eddac42738c8a1be6adb22fd42ed13d21b9aa8dcd2944f40d3fae85745591434"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/KultFilmler.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Ümitmod-turksinema64",
+    "internalName": "KultFilmler",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Kult Filmler · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 124424,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-27a9b2aa72436f29b5cbf39fc74e99b1554284de95fd639ae84cf27c0758f142"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/LiderFilmIzle.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "Ümitmod-turksinema65",
+    "internalName": "LiderFilmIzle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "LiderFilmİzle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144566,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=liderfilmizle.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-87cf678699a0f6563bc5cd3f8365165f6670c15f279471f5c1ac0d9f10dc69f4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/LightFlix.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Ümitmod-turksinema66",
+    "internalName": "LightFlix",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "LightFlix • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
+    "fileSize": 146398,
+    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/lightflix.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-7b5c9337953abf5f2e78263734e34361ebb6bbb988337c650c0a7a2849a4e9ab"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/LoveDrama.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Ümitmod-turksinema67",
+    "internalName": "LoveDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "loveDRAMA · 1080p Full HD dikey kısa diziler ve romantik bölümler (Canlı Firebase RTDB).",
+    "fileSize": 112393,
+    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/loveDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-085230c2a66e78626a9bc072a807c3324e30ca9546134322f558e591f26a11b2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Mapple.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "Ümitmod-turksinema68",
+    "internalName": "Mapple",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Mapple - Stream Movies, TV Shows & Anime in HD/4K (mapple.fun). Multi-source HLS streams.",
+    "fileSize": 140476,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "all",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/logos/mapple.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-c187063fd79a5ba32b8dbf48d5edfbb2f622b25bfc0f5140f1f0fd249763470d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/McDrama.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Ümitmod-turksinema69",
+    "internalName": "McDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "mcDRAMA · Micro Drama HD dikey kısa diziler ve mini seriler (Canlı Şifreli Gateway).",
+    "fileSize": 111936,
+    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/mcDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-5b693e6497b99690a91686850d911cce7169168f96d66904253a09da92c12222"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MicroDrama.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "Ümitmod-turksinema70",
+    "internalName": "MicroDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Micro Drama — ByteDance ShortPlay altyapılı popüler kısa drama dizileri.",
+    "fileSize": 112039,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "apiVersion": 1,
+    "fileHash": "sha256-1db4c3283f33e9c152de4a671e0206f2ef2242f83b1ee86e59212dc47b5663d7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MiniDiziIzle.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema71",
+    "internalName": "MiniDiziIzle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Mini Dizi İzle — Türkçe dublajlı ve altyazılı mini dizi platformu.",
+    "fileSize": 115324,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/minidiziizle.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-4ef98c7136cd1bdc8cf399e03bd489d4dcf592623f592045b4d828ed912aa280"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MinikaCocuk.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema72",
+    "internalName": "MinikaCocuk",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioKids · Minika Çocuk resmî program ve video kataloğu",
+    "fileSize": 118179,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=minikacocuk.com.tr&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-77887ed54826c5ea2884f8a8d97cf795a12e4a7b323a48775adf005642ad8265"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MinikaGO.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema73",
+    "internalName": "MinikaGO",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioKids · Minika GO resmî program ve video kataloğu",
+    "fileSize": 118163,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=minikago.com.tr&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-323e62060ba00cf796c9011491c24fe86175a2167cfdf498521e7367cfea0996"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MinuteDrama.cs3",
+    "status": 3,
+    "version": 16,
+    "name": "Ümitmod-turksinema74",
+    "internalName": "MinuteDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "MinuteDrama — Türkçe altyazılı dikey kısa drama dizileri ve mini diziler.",
+    "fileSize": 122756,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "apiVersion": 1,
+    "fileHash": "sha256-caabb40082212fbb6d5738acac08e60c4a7e41d8a8651e3c3e7b176bb66c9eb8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MoreShort.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "Ümitmod-turksinema75",
+    "internalName": "MoreShort",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "MoreShort - Türkçe ve İngilizce dikey kısa drama dizileri.",
+    "fileSize": 115230,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "apiVersion": 1,
+    "fileHash": "sha256-93fc8c47e233328e00bbf3c45ad336443eafb59985b7ecde56f677e7ac53408d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MtDrama.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Ümitmod-turksinema76",
+    "internalName": "MtDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "mtDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
+    "fileSize": 114687,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/mtDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a7e24bd6976f0b2cbef85e7d83a0959e8b81fd9cc3f581ac08de905f09cfb108"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MuseDrama.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "Ümitmod-turksinema77",
+    "internalName": "MuseDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "muse drama — Türkçe altyazılı dikey kısa drama dizileri ve mini diziler.",
+    "fileSize": 120474,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/musedrama.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-2c42e03509c3318019ff0f951289aa2e4b8a22a5ba974f419ea9951f56fde1fc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/MyDrama.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Ümitmod-turksinema78",
+    "internalName": "MyDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "My Drama — Türkçe altyazılı dikey kısa drama ve romantizm dizileri.",
+    "fileSize": 120725,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/mydrama.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-70ef5fd28610eb3168b680937bdc88fee07fe2f4457b1e0ca5235d5379fc85a3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/NetFilmizle.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "Ümitmod-turksinema79",
+    "internalName": "NetFilmizle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Net Filmizle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 129706,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=netfilmizle.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-a53fe1cd5f1a91d855cf57f3f86ce94b8ae33d2b1b4e94c70aafb9b5166ad0f7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/NetTV.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema80",
+    "internalName": "NetTV",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Net TV · Canlı TV, Ulusal, Spor, Sinema ve popüler diziler (Adnan4161 & Aksaçlı).",
+    "fileSize": 118830,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Live",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/nettv.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d5c63bcf58b0ff575002405fc63ec51a9ae5f6c240e9c814902c6eae90e2e770"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/NewTVLive.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema81",
+    "internalName": "NewTVLive",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "NewTV Live · Canlı TV, Türk kanalları, spor, sinema & ulusal yayınlar.",
+    "fileSize": 131129,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/newtvlive.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-6bbc49474e7499b7eac1f89883b714dd581ba55bcc1f20e22a3bc6a2dbbd09dc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/OiDrama.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Ümitmod-turksinema82",
+    "internalName": "OiDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "oiDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
+    "fileSize": 116998,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/oiDRAMA.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-6c616d21de2a1f8e4b4a4c1a7c24fcad5ce780e0809e5d54878d2d76ee795258"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/OnePaceTR.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema83",
+    "internalName": "OnePaceTR",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "One Pace TR · Manga temposuna sadık, dolgu bölümlerden arındırılmış One Piece Türkçe serisi (35 Ark & Güncel Bölümler).",
+    "fileSize": 117562,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/onepacetr.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-0600b9511aa2c605f5f64d033939c70a37f2f186477ac10db8b231f41bb18ec2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/PowerSinema.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "Ümitmod-turksinema84",
+    "internalName": "PowerSinema",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Power Sinema · 9.000+ Yerli & Yabancı Sinema, Animasyon ve Seri Filmler",
+    "fileSize": 133151,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "AnimeMovie",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-ea899d0a65a5f0ae5df2f6a1d7a3bdd8d09fc3dec9c7145fca0dfe78cec89806"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/RareFilmm.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Ümitmod-turksinema85",
+    "internalName": "RareFilmm",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Rare Filmm · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 118390,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-164d52bbfcd15eff6d7ada84a752274dccab4e58f175623c35836bdd56048e25"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/RecTV.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Ümitmod-turksinema86",
+    "internalName": "RecTV",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "RecTV · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 152230,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/assets/rectv.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-25dffa28d08afd8eef06ab8cb7a50f93b4338b75bde6eb1b9be6bf9959466ae6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SelcukFlix.cs3",
+    "status": 1,
+    "version": 9,
+    "name": "Ümitmod-turksinema87",
+    "internalName": "SelcukFlix",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "SelcukFlix · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 303714,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-469ebf6b1ec9469fc3aa9b748afcf3f6bfaeaa9147911466d85231ccb3b78989"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SetFilmIzle.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "Ümitmod-turksinema88",
+    "internalName": "SetFilmIzle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Set Film Izle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 130485,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.setfilmizle.ltd&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-0eb6e5bd3f11ce20cd861be7ad1ca9a6c6eb05a92d7471116bebde0443510a76"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SevenReels.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Ümitmod-turksinema89",
+    "internalName": "SevenReels",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "7Reels • 4K Direct Master Stream Router (VidFast, VidCore, VixSrc)",
+    "fileSize": 138286,
+    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/7reels.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-28149d54b73d03ad9e48f84dd18a0d6cc413e1609431702f1d2df36b22c42b52"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SezonlukDizi.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "Ümitmod-turksinema90",
+    "internalName": "SezonlukDizi",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Sezonluk Dizi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 130333,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-00628268938cc1a12e4ac791d5a79dc6a7070ff517949b0445c882b2fc0a0c1d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Shortizle.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Ümitmod-turksinema91",
+    "internalName": "Shortizle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Shortizle — Türkçe altyazılı ve dublajlı kısa ve mini diziler.",
+    "fileSize": 121742,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/shortizle.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-c6ca941a936abd4393a22bcdcdd41754ee7fc65f52263fa192a200e8ff5d9177"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/ShortMax.cs3",
+    "status": 3,
+    "version": 5,
+    "name": "Ümitmod-turksinema92",
+    "internalName": "ShortMax",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "ShortMax – Türkçe dublajlı ve altyazılı dikey kısa drama dizileri ve mini diziler.",
+    "fileSize": 113993,
+    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
+    "apiVersion": 1,
+    "fileHash": "sha256-f81ca6d909c259e4a77323c4b262331cb34f4cb73e3b624da2f73512d958c771"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/ShortsWave.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema93",
+    "internalName": "ShortsWave",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "ShortsWave — Dikey kısa drama dizileri, popüler mini seriler ve zengin drama arşivi.",
+    "fileSize": 115619,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/shortswave.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-0436ad114d068c60629576f5750b84259a0cc8c5e0464b57f2e0104f39fad76f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/ShotShort.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "Ümitmod-turksinema94",
+    "internalName": "ShotShort",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Shot Short — Türkçe altyazılı dikey kısa drama dizileri ve mini diziler.",
+    "fileSize": 122549,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "apiVersion": 1,
+    "fileHash": "sha256-819b3fb3a69a8bcdf94abf2ec4ac726cd7b4b2c9b92597240e6f407cdef0d9b8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SinemaCX.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema95",
+    "internalName": "SinemaCX",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Sinema C X · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 114924,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-ade67c1f7fc7c4bab6e38d368bee457f16fc7fd69331fb39b472bd81c4de4826"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SinemaGG.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "Ümitmod-turksinema96",
+    "internalName": "SinemaGG",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "SinemaGG · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 116216,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-06c27c9adea1165686d24aa58e5b198f4e6dd144d9ecd635371cf323f35b519a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Sinemakolik.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "Ümitmod-turksinema97",
+    "internalName": "Sinemakolik",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Sinemakolik · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 128053,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemakolik.com&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-38b3bd3284baaee2fd5d090a660145123efe990c0a6a5a88c05ca1682e11b15e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SinemaTV.cs3",
+    "status": 1,
+    "version": 9,
+    "name": "Ümitmod-turksinema98",
+    "internalName": "SinemaTV",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "SinemaTV · Azərbaycan və xarici filmlər, seriallar və cizgi filmləri.",
+    "fileSize": 139997,
+    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
+    "language": "az",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Cartoon"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/sinematv.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-5a315919b5d8996e811d6a0c9a2eb61821d5b44b97875374f99de2e33391bbaf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/SportsReplay.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Ümitmod-turksinema99",
+    "internalName": "SportsReplay",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Sports Replay · Formula 1, MotoGP, Futbol, NFL ve Spor Arşivi maç ve yarış tekrarları.",
+    "fileSize": 145474,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Live",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/sports.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-917fec572c32daf5ac0b94b1f2fda9e5a4bb8ea56efcf905846afcc57cd79762"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/StardustTV.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema100",
+    "internalName": "StardustTV",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "StardustTV — Popüler mini diziler, romantik ve mafya temalı kısa bölümlü dramalar.",
+    "fileSize": 116807,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/stardusttv.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-f15b9c1e943f418eea5f2cfd9f5eefca3d175f255316c4ec3334e060a9c30ba1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Tlctr.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Ümitmod-turksinema101",
+    "internalName": "Tlctr",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Tlctr · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 113323,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-540b6a66b052badcdb1a3fdcdb3363491ca9c709995579d9a3cdb3cbbadfd963"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/TrAnimeIzle.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Ümitmod-turksinema102",
+    "internalName": "TrAnimeIzle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "TrAnimeİzle · Türkiye'nin en popüler anime izleme platformu",
+    "fileSize": 117155,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.tranimeizle.live/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-26083e697666be23cb0869e2157a2a2be54817457bc7a54ff0f41f61b338e8d9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/TrDiziIzle.cs3",
+    "status": 1,
+    "version": 9,
+    "name": "Ümitmod-turksinema103",
+    "internalName": "TrDiziIzle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "TrDiziİzle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144430,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-94a7bf747877cdbb040f0e63f81be48f9ddf03392f826089acb1d2dd70e5fefe"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/TRSesliKitap.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema104",
+    "internalName": "TRSesliKitap",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "TR Sesli Kitap · Türkçe sesli kitaplar, romanlar, klasik eserler ve radyo tiyatrosu arşivi.",
+    "fileSize": 110060,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AudioBook",
+      "Podcast"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/trseslikitap.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-af39d42e8205a027bbd0e339e19a5edda3f2c7bf5564e4af74cf0aa106733a40"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/TryDrama.cs3",
+    "status": 1,
+    "version": 20,
+    "name": "Ümitmod-turksinema105",
+    "internalName": "TryDrama",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "TryDrama · Türkçe dublajlı ve altyazılı dikey kısa drama dizileri.",
+    "fileSize": 125178,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/trdrama.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-0f612ac1bf7daf25b5654be85fafdeaa6de804d1a0b95108c2f598bcad547222"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/TurkceCizgiFilmArsivi.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema106",
+    "internalName": "TurkceCizgiFilmArsivi",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioKids · Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
+    "fileSize": 115472,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-556d4706828c0be6161a081204984dcb5aa9d38f5a964477b9674a007de33638"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Velarium.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Ümitmod-turksinema107",
+    "internalName": "Velarium",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Velarium • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
+    "fileSize": 146431,
+    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/velarium.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-5a221b247e8b919774b87b6c910da32f8820dafcefc4f77919ef128b5858c0c1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/VibeShort.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema108",
+    "internalName": "VibeShort",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "VibeShort · Türkçe dublajlı ve altyazılı dikey kısa drama dizileri.",
+    "fileSize": 115723,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/vibeshort.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-b59915f285421f328c63b0b6e75a53232600da89c65846c6c871848fc83ddf2e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Watch2Movies.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "Ümitmod-turksinema109",
+    "internalName": "Watch2Movies",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Watch2 Movies · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 121627,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=movies2watch.watch&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-fca0cfefa18cf0e9e03c0d220f66b61c8b194e22af78eb784e350104f71a548e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/WebteIzle.cs3",
+    "status": 3,
+    "version": 16,
+    "name": "Ümitmod-turksinema110",
+    "internalName": "WebteIzle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Webte Izle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 124649,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle3.xyz&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-d9f1b031cecf5b9740ef530c679ab31308971bea21a1d4f90ea1f8e45c7449c8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Wfilmizle.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "Ümitmod-turksinema111",
+    "internalName": "Wfilmizle",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Wfilmizle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 118968,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=wfilmizle.click&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-8596708419a63fe973055feaed0a802c8494bf952fa45eaeb220e8bb8e23d885",
+    "hash": "8596708419a63fe973055feaed0a802c8494bf952fa45eaeb220e8bb8e23d885"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/WioCinema.cs3",
+    "status": 3,
+    "version": 13,
+    "name": "Ümitmod-turksinema112",
+    "internalName": "WioCinema",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Global movie and series providers with TMDB/IMDb catalog matching.",
+    "fileSize": 2506949,
+    "repositoryUrl": "https://github.com/Wiojelt/WioCinema",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8cebd73efa1d56f367a8457b874ce8fa5bfc1a02d570e25c8861a13353bb6ced"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/WioIPTVPanels.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "Ümitmod-turksinema113",
+    "internalName": "WioIPTVPanels",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioIPTVPanels - Tüm Türk Ulusal, Türk Spor ve Dünya Spor Kanalları (Eagle, 8kGold, Spor 20x, World Sport çoklu yayın alternatifleri)",
+    "fileSize": 150087,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-5b0d766add191f9600cca0d348b3702583ff1d0b4ff09cc6cd476a872a6a28a0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/WioShort.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Ümitmod-turksinema114",
+    "internalName": "WioShort",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioShort · Dikey kısa dizi ve mini drama Türkçe dublaj/altyazılı akışları.",
+    "fileSize": 117570,
+    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-83734ae25c622b8abe09773ba562bb6804c216b71aabfa27d0e19065e8c0b702"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/WioSpor.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Ümitmod-turksinema115",
+    "internalName": "WioSpor",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioSpor · Formula 1, MotoGP, Futbol, NFL ve Spor Arşivi tek eklentide.",
+    "fileSize": 145620,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Live",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/wiospor.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-40e0cb4fa9f8963653dfd4bd08cdd317f29090777e648a8ca34deed54844fbf7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/YabanciDizi.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Ümitmod-turksinema116",
+    "internalName": "YabanciDizi",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "Yabanci Dizi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144493,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=yabancidizi.news&sz=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-761719ee139e2a0a287f4fcbd24cc44f345488cfe0b7dcf9842c470d370f851d"
+  },
+  {
+    "name": "Ümitmod-turksinema117",
+    "internalName": "Anizium",
+    "version": 3,
+    "status": 1,
+    "fileSize": 136137,
+    "fileHash": "sha256-cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
+    "hash": "cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Anizium.cs3",
+    "description": "Yeşilçam TV · Klasik Türk Sineması, Kemal Sunal, Cüneyt Arkın arşivi",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=128",
+    "tvTypes": [
+      "Movie"
+    ],
+    "language": "tr",
+    "authors": [
+      "Umitmod"
+    ],
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "apiVersion": 1
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/turksinema-mirror/Youku.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Ümitmod-turksinema118",
+    "internalName": "Youku",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "YOUKU (优酷) — Popüler Çin ve Asya dizileri, tarihi ve romantik kısa diziler (Türkçe/İngilizce altyazılı).",
+    "fileSize": 117630,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "zh",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/youku.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-764870b983df49ee5e7dd31a806da6bb65381ca224a8ea5336c00e813d3fbf0c"
   }
 ]

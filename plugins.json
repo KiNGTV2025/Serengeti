@@ -1534,28 +1534,6 @@
     "name": "Ümitmod-fr4"
   },
   {
-    "name": "Ümitmod-wioland1",
-    "internalName": "MegaWio",
-    "pluginClassName": "wioland.WioLandPlugin",
-    "version": 4,
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/wioland-mirror/MegaWio.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/logo-20261004.png?rev=2",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioSinema, WioSpor, WioCinema, WioKids, WioAnime, WioAsya, ArcanaDrama, PltStream ve CloudStream Live Hub depolarını ekler.",
-    "status": 3,
-    "language": "tr",
-    "tvTypes": [
-      "Others"
-    ],
-    "apiVersion": 1,
-    "fileSize": 15200,
-    "fileHash": "sha256-a4030babdc5ea66f681a0a8c8c33266a1900dc3d14b5bf39c08bfa9963d26e50",
-    "repositoryUrl": "https://github.com/Wiojelt/WioLand",
-    "hash": "a4030babdc5ea66f681a0a8c8c33266a1900dc3d14b5bf39c08bfa9963d26e50"
-  },
-  {
     "name": "Ümitmod-wiospor1",
     "internalName": "WioSpor",
     "version": 69,
@@ -17551,5 +17529,27 @@
     "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/ramsan-mirror/YTS.cs3",
     "name": "Ümitmod-ramsan65",
     "fileHash": "sha256-2f143efef182a8f964bbc3f719c88ca051661948648a8144faf67b5ae1447b42"
+  },
+  {
+    "name": "Ümitmod-wioland1",
+    "internalName": "MegaWio",
+    "pluginClassName": "wioland.WioLandPlugin",
+    "version": 4,
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/wioland-mirror/MegaWio.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/logo-20261004.png?rev=2",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioSinema, WioSpor, WioCinema, WioKids, WioAnime, WioAsya, ArcanaDrama, PltStream ve CloudStream Live Hub depolarını ekler.",
+    "status": 3,
+    "language": "tr",
+    "tvTypes": [
+      "Others"
+    ],
+    "apiVersion": 1,
+    "fileSize": 15200,
+    "fileHash": "sha256-a4030babdc5ea66f681a0a8c8c33266a1900dc3d14b5bf39c08bfa9963d26e50",
+    "repositoryUrl": "https://github.com/Wiojelt/WioLand",
+    "hash": "a4030babdc5ea66f681a0a8c8c33266a1900dc3d14b5bf39c08bfa9963d26e50"
   }
 ]

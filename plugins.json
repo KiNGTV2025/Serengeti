@@ -3825,28 +3825,6 @@
     "fileHash": "sha256-764870b983df49ee5e7dd31a806da6bb65381ca224a8ea5336c00e813d3fbf0c"
   },
   {
-    "name": "Ümitmod-wioland1",
-    "internalName": "MegaWio",
-    "pluginClassName": "wioland.WioLandPlugin",
-    "version": 5,
-    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/wioland-mirror/MegaWio.cs3",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/logo-20261004.png?rev=2",
-    "authors": [
-      "Umitmod"
-    ],
-    "description": "WioSinema, WioSpor, WioCinema, WioKids, WioAnime, WioAsya, WioDrama, ArcanaDrama ve CloudStream Live Hub depolarını ekler.",
-    "status": 3,
-    "language": "tr",
-    "tvTypes": [
-      "Others"
-    ],
-    "apiVersion": 1,
-    "fileSize": 15158,
-    "fileHash": "sha256-62044f861659ce2099d4ab6e2be0e42a8236892319db9c991200238e2afb77be",
-    "repositoryUrl": "https://github.com/Wiojelt/WioLand",
-    "hash": "62044f861659ce2099d4ab6e2be0e42a8236892319db9c991200238e2afb77be"
-  },
-  {
     "name": "Ümitmod-wiospor1",
     "internalName": "WioSpor",
     "version": 69,
@@ -17335,5 +17313,27 @@
     "description": "Films et séries VF/VOSTFR via Movix & TMDB (plateformes, FStream, Wiflix)",
     "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/fr-mirror/Movix.cs3",
     "name": "Ümitmod-fr4"
+  },
+  {
+    "name": "Ümitmod-wioland1",
+    "internalName": "MegaWio",
+    "pluginClassName": "wioland.WioLandPlugin",
+    "version": 5,
+    "url": "https://raw.githubusercontent.com/KiNGTV2025/Serengeti/builds/wioland-mirror/MegaWio.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/logo-20261004.png?rev=2",
+    "authors": [
+      "Umitmod"
+    ],
+    "description": "WioSinema, WioSpor, WioCinema, WioKids, WioAnime, WioAsya, WioDrama, ArcanaDrama ve CloudStream Live Hub depolarını ekler.",
+    "status": 3,
+    "language": "tr",
+    "tvTypes": [
+      "Others"
+    ],
+    "apiVersion": 1,
+    "fileSize": 15158,
+    "fileHash": "sha256-62044f861659ce2099d4ab6e2be0e42a8236892319db9c991200238e2afb77be",
+    "repositoryUrl": "https://github.com/Wiojelt/WioLand",
+    "hash": "62044f861659ce2099d4ab6e2be0e42a8236892319db9c991200238e2afb77be"
   }
 ]
